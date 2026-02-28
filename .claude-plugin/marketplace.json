@@ -1,7 +1,7 @@
 {
   "name": "dev-process-enhancement-marketplace",
   "owner": {
-    "name": "hunterliu"
+    "name": "hunter-npu"
   },
   "metadata": {
     "description": "Development process enhancement plugins for Claude Code",
@@ -12,7 +12,7 @@
       "name": "dev-process-enhancement",
       "source": {
         "source": "url",
-        "url": "https://github.com/hunterliu/dev-process-enhancement.git"
+        "url": "https://github.com/hunter-npu/dev-process-enhancement.git"
       },
       "description": "Requirements confirmation with traceability and E2E UI testing with requirements coverage",
       "version": "1.0.0"
